@@ -1,0 +1,97 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    margin: 0;
+    padding: 40px 20px;
+    display: block;
+    text-align: center; 
+}
+
+.logo {
+    max-width: 140px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #1e293b;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+
+#userInput {
+    max-width: 420px;
+    margin: 0 auto 20px auto; 
+    text-align: left;
+
+#userInput input[type="text"] {
+    width: 240px;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    outline: none; 
+}
+
+#addBtn {
+    width: 50px;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #3b82f6; 
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 8px; 
+}
+
+
+#list-container {
+    max-width: 420px;
+    margin: 0 auto; 
+}
+
+.task-container {
+    background-color: white;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    text-align: left; 
+}
+
+.task-container input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 12px;
+    vertical-align: middle; 
+    cursor: pointer;
+}
+
+.task-container label {
+    font-size: 15px;
+    color: #334155;
+    vertical-align: middle;
+    display: inline-block;
+    width: 290px; 
+    word-break: break-word; 
+}
+
+.delete-btn {
+    width: 18px;
+    height: 18px;
+    float: right;
+    margin-top: 2px;
+    cursor: pointer;
+}
+
+
+p {
+    font-size: 15px;
+    font-weight: bold;
+    color: #475569;
+    margin: 8px 0;
+}
